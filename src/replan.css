@@ -1,0 +1,62 @@
+.rp-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 14px;
+}
+.rp-controls select {
+  width: 100%;
+}
+.rp-body .rp-card {
+  border: 1px solid var(--line);
+  background: #fafbfd;
+  border-radius: 12px;
+  padding: 18px;
+  display: grid;
+  align-content: start;
+  gap: 15px;
+  overflow-wrap: anywhere;
+}
+.rp-body .rp-next {
+  background: #f5f8ff;
+  border-color: #bed1fc;
+}
+.rp-card strong {
+  font-size: 21px;
+}
+.rp-next strong {
+  color: var(--blue);
+}
+.rp-trip {
+  display: grid;
+  gap: 11px;
+  border-top: 1px solid var(--line);
+  padding-top: 13px;
+  font-size: 13px;
+}
+.rp-trip small {
+  display: block;
+  margin-top: 4px;
+}
+.rp-trip span {
+  color: var(--blue);
+  font-weight: 600;
+}
+.rp-body .actions input {
+  min-width: 120px;
+}
+.rp-link {
+  white-space: nowrap;
+}
+@media (max-width: 600px) {
+  .rp-body .rp-card {
+    padding: 12px;
+  }
+  .rp-body .actions input {
+    flex: 1 0 100%;
+  }
+}
+.rp-trip .rp-vehicle {
+  color: #21467b;
+  line-height: 1.65;
+  font-variant-numeric: tabular-nums;
+}

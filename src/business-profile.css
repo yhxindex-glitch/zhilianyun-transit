@@ -1,0 +1,42 @@
+.bp-open {
+  display: grid;
+  gap: 3px;
+  text-align: left;
+}
+.bp-open > small {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  color: var(--blue);
+}
+.bp-open:hover > span,
+.bp-form .bp-manual {
+  color: var(--blue);
+}
+.bp-open svg {
+  transition: transform 0.16s;
+}
+.bp-open:hover svg {
+  transform: translateX(3px);
+}
+.bp-form .bp-facts {
+  border-inline-start: 3px solid var(--blue);
+  padding-inline-start: 13px;
+  overflow-wrap: anywhere;
+}
+.bp-facts h4 {
+  margin-bottom: 4px;
+}
+.bp-form .field select:disabled {
+  color: var(--ink);
+  background: var(--bg);
+  cursor: default;
+  opacity: 1;
+}
+.bp-form > .actions {
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.bp-form .bp-reset {
+  margin-right: auto;
+}

@@ -1,0 +1,235 @@
+.bi {
+  --ink: #172c48;
+  --muted: #536b87;
+  --line: #dce6f0;
+  --accent: #2158db;
+  --tint: #f4f8fd;
+  color: var(--ink);
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+  font-size: 13px;
+}
+.bi p,
+.bi ul {
+  margin: 0;
+  padding: 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.bi-drop {
+  border: 1px dashed #9bb5d2;
+  border-radius: 10px;
+  background: var(--tint);
+  transition:
+    background 0.18s,
+    border-color 0.18s;
+}
+.bi-drop button {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 9px;
+  width: 100%;
+  padding: 30px 8px;
+  color: var(--accent);
+  border-radius: inherit;
+}
+.bi-drop small {
+  color: var(--muted);
+  line-height: 1.65;
+}
+.bi-drop:hover,
+.bi-over {
+  background: #ebf2ff;
+  border-color: var(--accent);
+}
+.bi li,
+.bi-actions,
+.bi-label,
+.bi-tools,
+.bi-actions span,
+.bi-label button,
+.bi-tools label,
+.bi-success {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.bi li {
+  padding: 7px 0;
+  border-bottom: 1px solid var(--line);
+}
+.bi li b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+}
+.bi li button {
+  display: grid;
+  padding: 5px;
+}
+.bi-label,
+.bi-tools {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.bi textarea {
+  resize: vertical;
+  min-height: 88px;
+  line-height: 1.65;
+}
+.bi-actions {
+  justify-content: flex-end;
+  padding-top: 13px;
+  border-top: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+.bi-actions span {
+  color: var(--accent);
+}
+.bi-actions .btn:first-child:not(:last-child) {
+  margin-right: auto;
+}
+.bi-errors,
+.bi-help,
+.bi-success {
+  border-radius: 7px;
+  padding: 12px;
+  background: #fff3ed;
+  color: #a03913;
+  line-height: 1.7;
+  max-height: 130px;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.bi-help {
+  background: #fff8e6;
+  color: #755314;
+}
+.bi-success {
+  background: #ecfaf5;
+  color: #067356;
+  gap: 12px;
+}
+.bi-filters {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.bi-filters button {
+  padding: 6px 9px;
+  color: var(--muted);
+  border-radius: 6px;
+  font-size: 13px;
+}
+.bi-filters button:hover,
+.bi-filters [aria-pressed='true'] {
+  background: #ebf2ff;
+  color: var(--accent);
+}
+.bi-tools label {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding-left: 9px;
+}
+.bi-tools label input {
+  width: 130px;
+  border: none;
+  padding: 6px;
+  font-size: 13px;
+}
+.bi-table {
+  max-height: 43dvh;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overscroll-behavior: contain;
+}
+.bi-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) 52px minmax(0, 1.45fr) minmax(0, 3fr);
+  gap: 12px;
+  align-items: center;
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--line);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+.bi-row span:first-child,
+.bi-row small {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+}
+.bi-head {
+  position: sticky;
+  top: 0;
+  background: var(--tint);
+  color: var(--muted);
+  font-size: 12px;
+}
+.bi-table summary {
+  cursor: pointer;
+}
+.bi-table summary:hover,
+.bi-table details[open] summary {
+  background: var(--tint);
+}
+.bi-invalid summary span:last-child {
+  color: #b7400f;
+}
+.bi-table dl {
+  padding: 12px 16px;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(128px, 1fr));
+  gap: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.bi-table dt {
+  color: var(--muted);
+  font-size: 12px;
+}
+.bi-table dd {
+  margin: 5px 0 0;
+  overflow-wrap: anywhere;
+}
+.bi-table > p,
+.bi-table > .link {
+  padding: 18px;
+}
+@media (max-width: 620px) {
+  .bi-head {
+    display: none;
+  }
+  .bi-table summary {
+    grid-template-columns: minmax(0, 1fr) 60px;
+    gap: 4px;
+  }
+  .bi-row span:nth-child(n + 3) {
+    grid-column: 1/-1;
+  }
+  .bi-tools label,
+  .bi-tools label input {
+    width: 100%;
+  }
+  .bi-row small {
+    display: inline;
+    margin-left: 6px;
+  }
+  .bi-drop button {
+    padding: 18px 6px;
+  }
+  .desk-foot {
+    flex-wrap: wrap;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bi-drop {
+    transition: none;
+  }
+}
